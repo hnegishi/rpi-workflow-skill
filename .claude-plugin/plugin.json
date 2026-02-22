@@ -1,0 +1,11 @@
+{
+  "name": "rpi-workflow-skill",
+  "description": "Research -> Plan -> Implement workflow skill.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hnegishi"
+  },
+  "repository": "https://github.com/hnegishi/rpi-workflow-skill",
+  "license": "MIT",
+  "keywords": ["workflow", "research", "plan", "implement"]
+}

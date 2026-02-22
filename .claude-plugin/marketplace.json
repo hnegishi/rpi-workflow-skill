@@ -1,0 +1,16 @@
+{
+  "name": "rpi-workflow-skill",
+  "owner": {
+    "name": "hnegishi"
+  },
+  "plugins": [
+    {
+      "name": "rpi-workflow-skill",
+      "source": {
+        "source": "github",
+        "repo": "hnegishi/rpi-workflow-skill"
+      },
+      "description": "Research -> Plan -> Implement workflow skill."
+    }
+  ]
+}
